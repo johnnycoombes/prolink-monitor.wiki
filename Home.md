@@ -39,4 +39,8 @@ This is a fork of [fidow/prolink-monitor](https://github.com/fidow/prolink-monit
 - [HTTP API](https://github.com/johnnycoombes/prolink-monitor/blob/main/docs/api.md)
 - [Changelog](https://github.com/johnnycoombes/prolink-monitor/blob/main/CHANGELOG.md)
 
+## Support
+
+If Prolink Listener is useful to you, you can support its development on Ko-fi: [ko-fi.com/johnnycoombes](https://ko-fi.com/johnnycoombes) ☕
+
 Independent project. Not affiliated with or endorsed by AlphaTheta or Pioneer DJ.

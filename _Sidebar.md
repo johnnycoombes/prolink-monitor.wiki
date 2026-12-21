@@ -30,3 +30,5 @@
 ---
 
 [Repository](https://github.com/johnnycoombes/prolink-monitor) · [Releases](https://github.com/johnnycoombes/prolink-monitor/releases)
+
+☕ [Support on Ko-fi](https://ko-fi.com/johnnycoombes)
